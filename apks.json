@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "apps": [
     {
       "id": "look-up",
@@ -31,13 +31,13 @@
       "id": "blue-light",
       "name": "Blue Light (barebones)",
       "package": "app.bluelight.barebones",
-      "version_name": "0.6",
-      "version_code": 7,
+      "version_name": "0.7.1",
+      "version_code": 9,
       "file": "blue-light.apk",
-      "source_file": "blue-light-v0.6.apk",
-      "size_bytes": 256332,
+      "source_file": "blue-light-v0.7.1.apk",
+      "size_bytes": 276108,
       "size_mb": 0.3,
-      "sha256": "8ea76a05a772332a013c54add74d4f8b0c6eebd4faf386d79157e2e9e3f99560",
+      "sha256": "67797a104fad69b77776a8e7ca080d53fb93a19cc157a2f96fdabb449345a54e",
       "download_url": "https://github.com/Potential2/bojops/releases/download/current-apks/blue-light.apk"
     }
   ]
