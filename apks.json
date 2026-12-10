@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "apps": [
     {
       "id": "look-up",
       "name": "Look Up",
       "package": "com.potentialrealty.lookup",
-      "version_name": "1.10.8",
-      "version_code": 27,
+      "version_name": "1.10.9",
+      "version_code": 28,
       "file": "look-up.apk",
-      "source_file": "look-up-v1.10.8-vc27-release.apk",
-      "size_bytes": 66242691,
-      "size_mb": 66.2,
-      "sha256": "10e3541e62cdff413ce2c4f62781c6f93972a3cb97e5237ea49209f10caf11ee",
+      "source_file": "look-up-v1.10.9-vc28-release.apk",
+      "size_bytes": 66139490,
+      "size_mb": 66.1,
+      "sha256": "5f5a8a3a7675f443c0869cd0f9194505f444e342c37d3f5ddd3753b13d0d9833",
       "download_url": "https://github.com/Potential2/bojops/releases/download/current-apks/look-up.apk"
     },
     {
